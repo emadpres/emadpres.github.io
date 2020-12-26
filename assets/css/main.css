@@ -3209,6 +3209,7 @@ input, select, textarea {
 			transform: scale(0.8) rotate(-30deg); */
 		/* } */
 
+
 /* Nav */
 
 	#nav {
@@ -3227,6 +3228,7 @@ input, select, textarea {
 		border-top-right-radius: 0.25em;
 		cursor: default;
 		text-align: center;
+		z-index: 100;
 	}
 
 		#nav input, #nav select, #nav textarea {
@@ -3294,11 +3296,12 @@ input, select, textarea {
 				}
 
 					#nav ul li a:hover {
-						background-color: rgba(222, 222, 222, 0.25);
+						background-color: rgb(222, 222, 222);
+						text-decoration: none;
 					}
 
 					#nav ul li a.active {
-						background-color: #ffffff;
+						background-color: rgb(222, 222, 222);
 						box-shadow: none;
 					}
 
@@ -3322,13 +3325,13 @@ input, select, textarea {
 
 		@media screen and (max-width: 736px) {
 
-			#nav {
+			/* #nav {
 				display: none;
-			}
+			} */
 
-				#nav + #main {
+				/* #nav + #main {
 					padding-top: 0;
-				}
+				} */
 
 		}
 
