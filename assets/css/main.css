@@ -2256,6 +2256,10 @@ input, select, textarea {
 			font-family: 'Font Awesome 5 Brands';
 		}
 
+		.icon.academia:before {
+			font-family: 'Academicons';
+		}
+
 		.icon.major {
 			border: solid 1px;
 			display: inline-block;
