@@ -3857,8 +3857,20 @@ hr.h-divider {
 	margin: 10px 0;
 }
 
+hr.h-divider-100 {
+	margin: 10px 0;
+}
+
 span.v-divider::after {
 	content: "|";
 	display: inline;
 	color: #dddddd;
+}
+
+ul.alt {
+padding-left: 1.5em;
+}
+
+.statistics li span {
+	font-size: 2rem;
 }
