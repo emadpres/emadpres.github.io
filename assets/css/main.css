@@ -3815,3 +3815,50 @@ input, select, textarea {
 			}
 
 		}
+
+.title {
+	font-style: italic;
+	font-weight: 500;
+}
+
+.authors {
+	
+}
+
+.authors .me{
+	text-decoration: underline;
+}
+
+.award-icon{
+	color: gray;
+	font-size: 1rem;
+}
+.award-icon::after {
+	--icon-size: 16px;
+	content: "";
+	display: inline-block;
+	width: var(--icon-size);
+	height: var(--icon-size);
+	background: url('../../images/icon-award.png') no-repeat;
+	background-size: var(--icon-size);
+}
+
+.venue-extra-info {
+	font-size: 0.8rem;
+	opacity: 0.8;
+}
+
+.icon.solid.fa-trophy {
+	color: orange;
+}
+
+hr.h-divider {
+	width: 50%;
+	margin: 10px 0;
+}
+
+span.v-divider::after {
+	content: "|";
+	display: inline;
+	color: #dddddd;
+}
