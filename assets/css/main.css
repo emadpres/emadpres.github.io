@@ -3874,3 +3874,9 @@ padding-left: 1.5em;
 .statistics li span {
 	font-size: 2rem;
 }
+
+.email-domain {
+	width: 55px;
+	position: relative;
+	top: 3px;
+}
