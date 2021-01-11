@@ -3824,7 +3824,7 @@ input, select, textarea {
 	font-weight: 500;
 }
 
-.authors {
+.second-line, .authors {
 	color: gray;
 }
 
