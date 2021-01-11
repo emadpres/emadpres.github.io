@@ -3826,7 +3826,9 @@ input, select, textarea {
 }
 
 .authors .me{
-	text-decoration: underline;
+	font-weight: 400;
+	/*color: maroon;*/
+	/*font-style: italic;*/
 }
 
 .award-icon{
