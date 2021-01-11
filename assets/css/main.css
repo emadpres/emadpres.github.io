@@ -3219,9 +3219,12 @@ input, select, textarea {
 
 
 /* Nav */
-
+	
 	#myNavbar {
 		justify-content: center;
+	}
+	.navbar-nav > li {
+		white-space: nowrap;
 	}
 
 	#nav {
