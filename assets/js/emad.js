@@ -3,6 +3,20 @@ $("img.email-domain").click(function() {
     console.log("<EVENT> Tracking email-domain-click!")
 });
 
+
+$("a").click(function() {
+    console.log("<EVENT> Tracking outbound click!")
+
+    // Method suggested by Google (https://support.google.com/analytics/answer/7478520)
+    gtag('event', 'click', {
+        'event_category': 'outbound',
+        'event_label': $(this).attr("href"),
+        'transport_type': 'beacon',
+        // 'event_callback': function(){document.location = url;}
+    });
+});
+
+
 $("a.ai-google-scholar").click(function() {
     gtag('event', 'outbound-google-scholar', {'page_title': $(document).attr('title')});
     console.log("<EVENT> Tracking google-scholar!")
