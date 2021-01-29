@@ -19,7 +19,15 @@
 	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	<!-- Google Analytics -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-700J0N397W"></script>
-	<script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-700J0N397W');</script>
+	<script>
+		window.dataLayer = window.dataLayer || []; 
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+		gtag('config', 'G-700J0N397W', {  // this object to avoid warning (https://stackoverflow.com/questions/62569419/)
+			cookie_domain: 'emadpres.github.io',
+			cookie_flags: 'SameSite=None;Secure' 
+		});
+	</script>
 </head>
 
 <body class="is-preload">

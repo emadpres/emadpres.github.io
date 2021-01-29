@@ -18,9 +18,18 @@
 	<link rel="stylesheet" href="assets/css/main.css" />
 	<noscript>
 		<link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	
 	<!-- Google Analytics -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-700J0N397W"></script>
-	<script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-700J0N397W');</script>
+	<script>
+		window.dataLayer = window.dataLayer || []; 
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+		gtag('config', 'G-700J0N397W', {  // this object to avoid warning (https://stackoverflow.com/questions/62569419/)
+			cookie_domain: 'emadpres.github.io',
+			cookie_flags: 'SameSite=None;Secure' 
+		});
+	</script>
 </head>
 
 <body class="is-preload">
@@ -146,7 +155,7 @@
 				<h2>Contact</h2>
 				<dl class="alt">
 					<dt>Email</dt>
-					<dd>emad.aghajani<img class="email-domain" src="./images/email-domain.png" alt=""></dd>
+					<dd>emad.aghajani<img class="email-domain" id="domain-pic" src="./images/email-domain.png" alt=""></dd>
 					<!-- <dd><img src="./images/email.jpg" style="width: 200px; border: none; margin: 0; margin-top: -4px"></dd> -->
 					<dt>Phone</dt>
 					<dd>+41 58 666 4455 ext. 2252</dd>
@@ -183,6 +192,11 @@
 	</div>
 
 	<!-- Scripts -->
+	<script>
+		document.getElementById("domain-pic").onclick = function() {
+			gtag('event', 'ch-domain-click', {"A": 'a', "B": 'b'})
+		}
+	</script>
 	<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
 		integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
 		crossorigin="anonymous"></script>
