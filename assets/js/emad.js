@@ -10,7 +10,7 @@ $("a").click(function() {
     // Method suggested by Google (https://support.google.com/analytics/answer/7478520)
     gtag('event', 'click', {
         'event_category': 'outbound',
-        'event_label': $(this).attr("href"),
+        'dest_url': $(this).attr("href"),
         'transport_type': 'beacon',
         // 'event_callback': function(){document.location = url;}
     });
@@ -21,12 +21,10 @@ $("a.ai-google-scholar").click(function() {
     gtag('event', 'outbound-google-scholar', {'page_title': $(document).attr('title')});
     console.log("<EVENT> Tracking google-scholar!")
 
-    console.log($(this).attr("href"));
-
     // Alternative method suggested by Google (https://support.google.com/analytics/answer/7478520)
     gtag('event', 'click', {
         'event_category': 'outbound',
-        'event_label': $(this).attr("href"),
+        'dest_url': $(this).attr("href"),
         'transport_type': 'beacon',
         // 'event_callback': function(){document.location = url;}
     });
@@ -39,7 +37,7 @@ $("a.ai-dblp").click(function() {
     // Alternative method suggested by Google (https://support.google.com/analytics/answer/7478520)
     gtag('event', 'click', {
         'event_category': 'outbound',
-        'event_label': $(this).attr("href"),
+        'dest_url': $(this).attr("href"),
         'transport_type': 'beacon',
         // 'event_callback': function(){document.location = url;}
     });
@@ -65,7 +63,7 @@ $("a.fa-linkedin").click(function() {
     // Alternative method suggested by Google (https://support.google.com/analytics/answer/7478520)
     gtag('event', 'click', {
         'event_category': 'outbound',
-        'event_label': $(this).attr("href"),
+        'dest_url': $(this).attr("href"),
         'transport_type': 'beacon',
         // 'event_callback': function(){document.location = url;}
     });
@@ -78,7 +76,7 @@ $("a.fa-twitter").click(function() {
     // Alternative method suggested by Google (https://support.google.com/analytics/answer/7478520)
     gtag('event', 'click', {
         'event_category': 'outbound',
-        'event_label': $(this).attr("href"),
+        'dest_url': $(this).attr("href"),
         'transport_type': 'beacon',
         // 'event_callback': function(){document.location = url;}
     });
