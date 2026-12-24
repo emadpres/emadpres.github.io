@@ -1,222 +1,72 @@
-<!DOCTYPE HTML>
-<!--
-	Originally from: https://html5up.net/stellar
-	Stellar by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-	<title>Emad Aghajani</title>
-	<link rel="icon" href="./images/favicon.ico">
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
-		integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
-	<script src="https://code.jquery.com/jquery-3.5.1.slim.js"
-		integrity="sha256-DrT5NfxfbHvMHux31Lkhxg42LY6of8TaYyK50jnxRnM=" crossorigin="anonymous"></script>
-
-	<!-- Google Analytics -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-700J0N397W"></script>
-	<script>
-		window.dataLayer = window.dataLayer || [];
-		function gtag() { dataLayer.push(arguments); }
-		gtag('js', new Date());
-		gtag('config', 'G-700J0N397W', {  // this object to avoid warning (https://stackoverflow.com/questions/62569419/)
-			cookie_domain: 'emadpres.github.io',
-			cookie_flags: 'SameSite=None;Secure'
-		});
-	</script>
+<meta charset="utf-8">
+<title>Emad Aghajani, senior software engineer in Rust</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CV of Emad Aghajani, senior software engineer working in Rust, based in Lugano, Switzerland.">
+<link rel="icon" href="images/favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-700J0N397W"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('js', new Date());
+gtag('config', 'G-700J0N397W', {  // this object to avoid warning (https://stackoverflow.com/questions/62569419/)
+cookie_domain: 'emadpres.github.io',
+cookie_flags: 'SameSite=None;Secure'
+});
+</script>
 </head>
+<body>
+<div class="page">
+  <aside><div class="side">
+    <div class="who">
+      <img src="assets/emad.jpg" width="120" height="120" alt="Emad Aghajani">
+      <div>
+        <h1 class="name">Emad Aghajani</h1>
+        <p class="role">Senior software engineer in Rust</p>
+        <p class="place">Lugano, Switzerland</p>
+      </div>
+    </div>
+    <nav aria-label="Pages"><a href="index.html" aria-current="page">CV</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a></nav>
+    <div class="links"><a href="#" id="mail">Email</a><a href="https://www.linkedin.com/in/eaghajani/">LinkedIn</a><a href="https://github.com/emadpres/">GitHub</a></div>
+    <div class="skills">
+      <h2>Skills</h2>
+      <b>Rust</b>
+      <p>Python, C++, Java, SQL</p>
+      <p>Web services, performance and scalability, 3D pipelines, Blender 3D API, team leadership</p>
+    </div>
+  </div></aside>
 
-<body class="is-preload">
-
-	<!-- Wrapper -->
-	<div id="wrapper">
-		<!-- Header -->
-		<header id="header" class="alt">
-			<!-- <span class="logo"><img src="images/emad.jpg" alt="My Picture" width="100" /></span> -->
-			<h1>Emad Aghajani</h1>
-			<p>Software Engineer @ <a href="https://hegias.com/en/">HEGIAS</a>
-			<ul class="icons">
-				<li><a href="https://www.linkedin.com/in/eaghajani/" target="_blank"
-						class="icon brands fa-linkedin alt"><span class="label">LinkedIn</span></a></li>
-				<li><a href="https://github.com/emadpres/" target="_blank" class="icon brands fa-github alt"><span
-							class="label">GitHub</span></a></li>
-				<li><a href="https://scholar.google.com/citations?hl=en&user=DHqlPkAAAAAJ" target="_blank"
-						class="icon academia ai-google-scholar alt"><span class="label">Google Scholar</span></a></li>
-
-			</ul>
-		</header>
-
-		<!-- Nav -->
-		<nav class="navbar navbar-expand-md navbar-light" id="nav">
-			<span class="navbar-brand"></span>
-			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#myNavbar"
-				aria-controls="myNavbar" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="navbar-toggler-icon"></span>
-			</button>
-			<div class="collapse navbar-collapse" id="myNavbar">
-				<ul class="navbar-nav">
-					<li class=""><a class="active" href="#"> <i class="icon solid fa-home"></i> Home</a></li>
-					<li class=""><a class="" href="./publications.html"><i
-								class="icon solid fa-book"></i>Publications</a></li>
-					<li class=""><a class="" href="./services.html"><i
-								class="icon solid fa-hands-helping"></i>Services</a></li>
-					<li class=""><a class="" href="./teaching.html"><i
-								class="icon solid fa-chalkboard-teacher"></i>Teaching</a></li>
-					<li class=""><a class="" href="./projects.html"><i
-								class="icon solid fa-laptop-code"></i>Projects</a></li>
-				</ul>
-			</div>
-		</nav>
-
-		<!-- Main -->
-		<div id="main">
-
-			<!-- Introduction -->
-			<section class="main">
-				<div class="spotlight">
-					<div class="content">
-						<header class="major">
-							<h2>About Me</h2>
-						</header>
-						<p>
-							Currently, I am a software engineer at <a href="https://hegias.com/en/">HEGIAS</a> leading the 3D Pipeline team.
-							My responsibilities range from developing several backbone web services for processing and optimizing clients’ 3D files using Blender 3D API, to leading and optimizing the dev processes in my team, with an eye on the performance and scalability of the services.
-						</p>
-						<p>
-							Before that, I was a postdoctoral researcher (2020-2022) and PhD candidate (2016-2020) at <a
-								href="https://seart.si.usi.ch/" target="_blank">SEART</a> and <a
-								href="https://reveal.si.usi.ch/" target="_blank">REVEAL</a> research groups, at <a
-								href="https://si.usi.ch/" target="_blank">Software Institute</a>, USI, Switzerland under
-							the supervision of
-							<a href="https://www.inf.usi.ch/faculty/bavota/" target="_blank">Prof. Gabriele Bavota</a>
-							and <a href="https://www.inf.usi.ch/faculty/lanza/" target="_blank">Prof. Michele Lanza</a>.
-							</p>
-							<p>
-							My research focused on mining and analyzing software repositories at scale, and exploiting
-							such
-							data to devise machine-learning techniques to automate software developers' tasks (e.g.,
-							automated generation of code and documentation)
-						</p>
-
-						<!-- <ul class="actions">
-							<li><a href="./assets/cv-emad-aghajani.pdf" class="button">Download my CV</a></li>
-						</ul> -->
-					</div>
-					<span class="image"><img src="images/emad.jpg" alt="" /></span>
-				</div>
-			</section>
-			<!-- /Introduction -->
-
-
-			<!-- Education -->
-			<section class="main">
-				<div class="">
-					<div class="content">
-						<!-- <header class="major"> -->
-						<h2>Education</h2>
-						<!-- </header> -->
-						<div class="table-wrapper">
-							<table>
-								<tbody>
-									<tr>
-										<td>Postdoc</td>
-										<td>2020-Present</td>
-										<td><a href="https://seart.si.usi.ch/" target="_blank">SEART</a>, <a
-												href="https://si.usi.ch/" target="_blank">Software Institute</a></td>
-									</tr>
-									<tr>
-										<td>PhD</td>
-										<td>2016-2020</td>
-										<td><a href="https://reveal.si.usi.ch/" target="_blank">REVEAL</a>, <a
-												href="https://inf.usi.ch/" target="_blank">
-												Università della Svizzera italiana</a></td>
-									</tr>
-									<tr>
-										<td>MSc</td>
-										<td>2014-2016</td>
-										<td><a href="http://ce.sharif.edu/" target="_blank">Sharif University of
-												Technology</a></td>
-									</tr>
-									<tr>
-										<td>BSc</td>
-										<td>2009-2014</td>
-										<td><a href="http://www.iust.ac.ir/en" target="_blank">University of Science and
-												Technology</a></td>
-									</tr>
-								</tbody>
-							</table>
-						</div>
-					</div>
-				</div>
-			</section>
-			<!-- /Background -->
-
-		</div>
-
-		<!-- Footer -->
-		<footer id="footer">
-			<section class="left">
-				<h2>Contact</h2>
-				<dl class="alt">
-					<dt>Email</dt>
-					<dd>emadpres<img class="email-domain" src="./images/email-domain.png" alt="email-domain"></dd>
-					<dt>Address</dt>
-					<dd>Lugano, Switzerland</dd>
-				</dl>
-			</section>
-			<section class="right">
-				<h2>Social Media</h2>
-				<ul class="icons">
-					<li><a href="https://scholar.google.com/citations?hl=en&user=DHqlPkAAAAAJ" target="_blank"
-							class="icon academia ai-google-scholar alt"><span class="label">Google Scholar</span></a>
-					</li>
-					<li><a href="https://dblp.org/pid/200/9157" target="_blank" class="icon academia ai-dblp alt"><span
-								class="label">DBLP</span></a></li>
-					<!-- <li><a href="https://publons.com/researcher/ target="_blank" class="icon academia ai-publons alt"><span class="label">Publons</span></a></li> -->
-					<li><a href="https://github.com/emadpres/" target="_blank" class="icon brands fa-github alt"><span
-								class="label">GitHub</span></a></li>
-					<li><a href="https://www.linkedin.com/in/eaghajani/" target="_blank"
-							class="icon brands fa-linkedin alt"><span class="label">LinkedIn</span></a></li>
-					<li><a href="https://twitter.com/emadpres/" target="_blank" class="icon brands fa-twitter alt"><span
-								class="label">Instagram</span></a></li>
-				</ul>
-				<!-- <p>Sed lorem ipsum dolor sit amet et nullam consequat feugiat consequat magna adipiscing tempus etiam dolore veroeros. eget dapibus mauris. Cras aliquet, nisl ut viverra sollicitudin, ligula erat egestas velit, vitae tincidunt odio.</p>
-							<ul class="actions">
-								<li><a href="generic.html" class="button">Learn More</a></li>
-							</ul> -->
-			</section>
-			<p class="copyright">&copy; Emad Aghajani. Design: <a href="https://html5up.net" target="_blank">HTML5
-					UP</a>.</p>
-		</footer>
-
-	</div>
-
-	<!-- Scripts -->
-	<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-		integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-		crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
-		integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
-		crossorigin="anonymous"></script>
-
-	<script src="assets/js/jquery.min.js"></script>
-	<script src="assets/js/jquery.scrollex.min.js"></script>
-	<script src="assets/js/jquery.scrolly.min.js"></script>
-	<script src="assets/js/browser.min.js"></script>
-	<script src="assets/js/breakpoints.min.js"></script>
-	<script src="assets/js/util.js"></script>
-	<script src="assets/js/main.js"></script>
-	<script src="assets/js/emad.js"></script>
-
+  <main class="cv">
+    <p class="intro">I’m a senior software engineer working in Rust. I’ve led a 3D pipeline team, built the backbone web services behind it, and hold a PhD in software engineering.</p>
+    <section>
+      <h2>Experience</h2>
+      <ul class="rows">
+        <!-- TO FILL IN. New job: replace "Now" with "2026–now" (your start year), add ", Company name" after the title,
+             and put a <br> and one line on what you build in Rust before </div>. -->
+        <li><span class="when">Now</span><div><b>Senior software engineer, Rust</b></div></li>
+        <!-- TO FILL IN. HEGIAS: replace "Previously" with your years there. -->
+        <li><span class="when">Previously</span><div><b>Software engineer, 3D Pipeline lead, HEGIAS</b><br>Built backbone web services that process and optimize clients’ 3D files. Led the team and its development process, with a focus on performance and scalability.</div></li>
+        <li><span class="when">2013–2016</span><div><b>Game developer and software architect, Medrick Game Studio</b><br>Cut memory use, built tools to track memory leaks, and shipped games across platforms and stores. Part-time.</div></li>
+      </ul>
+    </section>
+    <section>
+      <h2>PhD and research</h2>
+      <ul class="rows"><li><span class="when">2016–2022</span><div><b>PhD and postdoc in software engineering, USI Lugano</b><br>Published 11 peer-reviewed papers, including three at ICSE and two in IEEE TSE, and won the Best Tool Demo Award at ICPC 2017. <a href="publications.html">See the publications</a></div></li></ul>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <ul class="rows tight">
+        <li><span class="when">2014–2016</span><div><b>MSc</b>, Sharif University of Technology</div></li>
+        <li><span class="when">2009–2014</span><div><b>BSc</b>, University of Science and Technology</div></li>
+      </ul>
+    </section>
+  </main>
+</div>
+<script src="assets/site.js"></script>
 </body>
-
 </html>
