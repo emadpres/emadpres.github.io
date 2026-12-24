@@ -22,3 +22,5 @@ I need to add a section about students I coadvised with a screenshot/link to the
   - Project: VSCode Autocompletion
   - Repo: https://gitlab.reveal.si.usi.ch/students/2021/matteo-omenetti/*
   - Thesis: https://gitlab.reveal.si.usi.ch/students/2021/matteo-omenetti/thesis
+
+
