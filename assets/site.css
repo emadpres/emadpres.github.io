@@ -5,12 +5,6 @@ h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}
 a{color:var(--blue);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 
-html{background:linear-gradient(90deg,var(--navy) 300px,#fff 300px);overscroll-behavior-y:none}
-body{background:none}
-.page{min-height:100dvh}
-@media(max-width:820px){html{background:#fff}.page{min-height:0}}
-@media print{html{background:none}.page{min-height:0}}
-
 /* Page frame: sidebar and content */
 .page{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100vh}
 aside{background:var(--navy);color:#fff;padding:36px}
@@ -68,4 +62,25 @@ main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
   body{font-size:10.5pt}.page{grid-template-columns:58mm minmax(0,1fr);min-height:0}
   aside{background:none;color:#000;padding:0 6mm 0 0}aside a,.place,.skills p{color:#000}nav{display:none}
   main{padding:0}.cv{justify-content:flex-start;gap:5mm}.intro{font-size:12.5pt}.name{font-size:22pt}
+}
+
+/* Keep this block last: it overrides rules above. */
+html{background:var(--navy) linear-gradient(90deg,var(--navy) 300px,#fff 300px);overscroll-behavior-y:none}
+body{background:none}
+.page{min-height:100dvh}
+@media(max-width:820px){html{background:#fff}.page{min-height:0}}
+@media print{html{background:none}.page{min-height:0}}
+@media screen and (min-width:821px) and (max-height:800px){
+  aside{padding-block:22px}.side{top:22px;gap:12px}.who{gap:12px}
+  .who img{width:88px;height:88px}.name{font-size:32px}
+  .cv{padding-block:22px;gap:20px}.intro{font-size:19px}.cv h2{margin-bottom:8px}.rows{gap:10px}
+}
+/* Tablets: the sidebar stays put and only the content scrolls, so nothing shows below the sidebar. */
+@media screen and (min-width:821px) and (any-pointer:coarse){
+  html,body{height:100%;overflow:hidden}
+  .page{height:100dvh;min-height:0;grid-template-rows:minmax(0,1fr)}
+  .side{position:static}
+  aside{overflow-y:auto;box-shadow:0 100px 0 var(--navy)}
+  main{overflow-y:auto;overscroll-behavior-y:contain}
+  .cv{justify-content:safe center}
 }
