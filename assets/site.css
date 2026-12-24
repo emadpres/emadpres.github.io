@@ -18,7 +18,6 @@ nav a{display:block;padding:9px 0;font-size:18px;text-decoration:none;border-top
 nav a:last-child{border-bottom:1px solid #45526f}
 nav a:hover{text-decoration:underline}nav a[aria-current]{font-weight:700}nav a[aria-current]::after{content:"";float:right;width:9px;height:9px;margin-top:9px;background:#fff;border-radius:50%}
 .links{display:flex;flex-wrap:wrap;gap:0 18px}.links a{padding:9px 0;overflow-wrap:anywhere}
-.skills h2{font-size:16px}.skills b{display:block;font-size:26px;line-height:1.2;margin-top:4px}.skills p{color:#dbe2f0;margin-top:6px}
 
 main{padding:44px clamp(20px,4.4vw,60px)}
 main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
@@ -52,7 +51,7 @@ main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
   .name{font-size:28px}.role{margin-top:4px;font-size:17px}
   nav{display:flex;gap:22px;border-top:1px solid #45526f}
   nav a,nav a:last-child{border:0;padding:12px 0;font-size:17px}
-  nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}nav a[aria-current]::after{content:none}
+  nav a[aria-current]{font-weight:400;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}nav a[aria-current]::after{content:none}
   .links a{padding:11px 0}
   main{padding-block:28px 40px}.intro{font-size:19px}
   .rows li,.list li{grid-template-columns:minmax(0,1fr)}
@@ -60,7 +59,7 @@ main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
 @media print{
   @page{size:A4;margin:12mm}
   body{font-size:10.5pt}.page{grid-template-columns:58mm minmax(0,1fr);min-height:0}
-  aside{background:none;color:#000;padding:0 6mm 0 0}aside a,.place,.skills p{color:#000}nav{display:none}
+  aside{background:none;color:#000;padding:0 6mm 0 0}aside a,.place{color:#000}nav{display:none}
   main{padding:0}.cv{justify-content:flex-start;gap:5mm}.intro{font-size:12.5pt}.name{font-size:22pt}
 }
 
