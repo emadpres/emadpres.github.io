@@ -5,7 +5,7 @@
     if (mail.dataset.shown) return;            // second click: the ordinary mailto link
     e.preventDefault();
     const address = ['emadpres', ['gmail', 'com'].join('.')].join('@');
-    mail.textContent = address;
+    mail.querySelector('span').textContent = address;
     mail.href = 'mailto:' + address;
     mail.dataset.shown = '1';
   });
