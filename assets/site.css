@@ -46,10 +46,10 @@ main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
 .grid .state{color:var(--blue);font-weight:700;margin-bottom:4px}
 .part{margin-top:48px}.part+.grid{margin-top:16px}.games{margin-top:16px}
 .grid .links,.feature .links{margin-top:2px;font-weight:500}
-.feature{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px 28px;align-items:start;max-width:1080px;margin:16px 0 28px}
+.feature{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px 28px;align-items:start;max-width:1080px;margin:16px 0 28px}
 .feature figure>*{width:100%;height:auto;display:block}
 .feature h3{font-size:21px;line-height:1.2}.feature .when{color:var(--soft);margin:2px 0 6px}.feature p+p:not(.when){margin-top:6px}
-@media(max-width:560px){.feature{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.feature{grid-template-columns:minmax(0,1fr)}.feature figure{max-width:240px}}
 
 @media(max-width:820px){
   .page{grid-template-columns:minmax(0,1fr);min-height:0}
