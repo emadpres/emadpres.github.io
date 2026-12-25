@@ -25,12 +25,11 @@ nav a:hover{text-decoration:underline}nav a[aria-current]{font-weight:700}nav a[
 .links span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}.links a:hover span{text-decoration-thickness:2px}
 .icon{width:18px;height:18px;flex:none;fill:currentColor}
 .side .links{flex-direction:column}
-.switches{display:flex;gap:28px}
-.switches button{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0;border:0;background:none;color:#c3cde2;font:inherit;font-size:15px;cursor:pointer}
-.switches i{width:40px;height:22px;border:2px solid #c3cde2;border-radius:11px;padding:2px}
-.switches i::before{content:"";display:block;width:14px;height:14px;border-radius:50%;background:#fff}
-.switches [aria-checked=true] i::before{margin-left:18px}
-.switches [aria-checked=false]>:first-child,.switches [aria-checked=true]>:last-child{color:#fff;font-weight:700}
+/* Language and dark mode: each button shows only what it switches to. */
+.switches{display:flex;gap:6px;margin-left:-8px}
+.switches button{display:grid;place-items:center;min-width:34px;height:34px;padding:0 8px;border:0;background:none;color:#93a0bb;font:inherit;font-size:14px;cursor:pointer}
+.switches button:hover{color:#fff}.switches .icon{width:15px;height:15px}
+.switches [aria-checked=false]>:first-child,.switches [aria-checked=true]>:last-child{display:none}
 
 main{padding:44px clamp(20px,4.4vw,60px)}
 main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
@@ -54,9 +53,9 @@ main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
 .grid figure svg,.grid figure img{width:100%;height:100%;display:block;object-fit:cover}
 .grid h2{color:var(--ink);font-size:21px;margin:14px 0 4px}
 .grid .state{color:var(--blue);font-weight:700;margin-bottom:4px}
-.part{margin-top:48px}.part+.grid{margin-top:16px}.games{margin-top:16px}.games .links{font-weight:500}
+.part{margin-top:48px}.part+.grid{margin-top:16px}
 .grid .links,.feature .links{margin-top:2px;font-weight:500}
-.feature{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px 28px;align-items:start;max-width:1080px;margin:16px 0 28px}
+.feature{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px 28px;align-items:start;max-width:1080px;margin:16px 0 32px}
 .feature figure>*{width:100%;height:auto;display:block}
 .feature h3{font-size:21px;line-height:1.2}.feature .when{color:var(--soft);margin:2px 0 6px}.feature p+p:not(.when){margin-top:6px}
 @media(max-width:560px){.feature{grid-template-columns:minmax(0,1fr)}.feature figure{max-width:240px}}
@@ -71,7 +70,11 @@ main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
   nav a,nav a:last-child{border:0;padding:12px 0;font-size:17px}
   nav a[aria-current]{font-weight:400;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}nav a[aria-current]::after{content:none}
   .links a{padding:11px 0}
-  .side .links{display:grid;grid-template-columns:auto auto;justify-content:start;gap:0 28px}.side .links a{padding:8px 0}.switches button{min-height:40px}
+  .side .links{display:grid;grid-template-columns:auto auto;justify-content:start;gap:0 28px}.side .links a{padding:8px 0}
+  .side{grid-template-columns:minmax(0,1fr) auto}.who,.side .links{grid-column:1/-1}
+  .switches{grid-area:2/2;margin:0 -8px 0 0;gap:0;align-items:center;position:relative}
+  .switches::before{content:"";position:absolute;inset:0 8px auto -14px;border-top:1px solid #45526f}
+  .switches button{height:44px}
   main{padding-block:28px 40px}.intro{font-size:19px}
   .rows li,.list li{grid-template-columns:minmax(0,1fr)}
 }
