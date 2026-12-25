@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Emad Aghajani, senior software engineer in Rust</title>
+<title data-it="Emad Aghajani, senior software engineer in Rust">Emad Aghajani, senior software engineer in Rust</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="CV of Emad Aghajani, senior software engineer working in Rust, based in Lugano, Switzerland.">
 <link rel="icon" href="images/favicon.ico">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/settings.js"></script>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-700J0N397W"></script>
 <script>
@@ -28,38 +29,42 @@ cookie_flags: 'SameSite=None;Secure'
       <div>
         <h1 class="name">Emad Aghajani</h1>
         <p class="role">Senior software engineer</p>
-        <p class="place">Lugano, Switzerland</p>
+        <p class="place"><span lang="en">Lugano, Switzerland</span><span lang="it">Lugano, Svizzera</span></p>
       </div>
     </div>
-    <nav aria-label="Pages"><a href="index.html" aria-current="page">CV</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a></nav>
-    <div class="links"><a href="#" id="mail"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#email"/></svg><span>Email</span></a><a href="https://www.linkedin.com/in/eaghajani/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg><span>LinkedIn</span></a><a href="https://github.com/emadpres/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg><span>GitHub</span></a><a href="pdfs/emad-aghajani-cv.pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span>Download CV</span></a></div>
+    <nav aria-label="Pages" data-it="Pagine"><a href="index.html" aria-current="page">CV</a><a href="publications.html"><span lang="en">Publications</span><span lang="it">Pubblicazioni</span></a><a href="projects.html"><span lang="en">Projects</span><span lang="it">Progetti</span></a></nav>
+    <div class="links"><a href="#" id="mail"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#email"/></svg><span>Email</span></a><a href="https://www.linkedin.com/in/eaghajani/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg><span>LinkedIn</span></a><a href="https://github.com/emadpres/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg><span>GitHub</span></a><a href="pdfs/emad-aghajani-cv.pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span lang="en">Download CV</span><span lang="it">Scarica CV (inglese)</span></a></div>
+    <div class="switches">
+      <button type="button" role="switch" id="lang" aria-checked="false" aria-label="Italiano"><span aria-hidden="true">EN</span><i></i><span aria-hidden="true">IT</span></button>
+      <button type="button" role="switch" id="mode" aria-checked="false" aria-label="Dark mode" data-it="Modalità scura"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg><i></i><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg></button>
+    </div>
   </div></aside>
 
   <main class="cv">
-    <p class="intro">I build software where performance depends on good algorithms and sound architecture. Today that is a custom-built database engine in Rust.</p>
+    <p class="intro"><span lang="en">I build software where performance depends on good algorithms and sound architecture. Today that is a custom-built database engine in Rust.</span><span lang="it">Sviluppo software in cui le prestazioni dipendono da buoni algoritmi e da un’architettura solida. Oggi lavoro a un motore di database su misura in Rust.</span></p>
     <section>
-      <h2>Skills</h2>
+      <h2><span lang="en">Skills</span><span lang="it">Competenze</span></h2>
       <ul class="rows tight">
-        <li><span class="when">Languages</span><div><b>Rust</b>, <b>C++</b>, Python, Java, SQL</div></li>
-        <li><span class="when">Systems</span><div>Database engines, algorithms, software architecture, parallelism, performance</div></li>
-        <li><span class="when">Tools</span><div>Linux, Git, Docker, CI/CD, AWS, PostgreSQL</div></li>
-        <li><span class="when">AI</span><div>Development with multiple agents (Claude, Copilot), machine learning for code</div></li>
+        <li><span class="when"><span lang="en">Languages</span><span lang="it">Linguaggi</span></span><div><b>Rust</b>, <b>C++</b>, Python, Java, SQL</div></li>
+        <li><span class="when"><span lang="en">Systems</span><span lang="it">Sistemi</span></span><div><span lang="en">Database engines, algorithms, software architecture, parallelism, performance</span><span lang="it">Motori di database, algoritmi, architettura software, parallelismo, prestazioni</span></div></li>
+        <li><span class="when"><span lang="en">Tools</span><span lang="it">Strumenti</span></span><div>Linux, Git, Docker, CI/CD, AWS, PostgreSQL</div></li>
+        <li><span class="when"><span lang="en">AI</span><span lang="it">IA</span></span><div><span lang="en">Development with multiple agents (Claude, Copilot), machine learning for code</span><span lang="it">Sviluppo con più agenti (Claude, Copilot), machine learning applicato al codice</span></div></li>
       </ul>
     </section>
     <section>
-      <h2>Experience</h2>
+      <h2><span lang="en">Experience</span><span lang="it">Esperienza</span></h2>
       <ul class="rows">
-        <li><span class="when">2023–now</span><div><b>Senior software engineer, <a href="https://natzka.com/">Natzka</a></b><br>Develop the custom-built Rust database engine at the core of a decision intelligence platform.</div></li>
-        <li><span class="when">2022–2023</span><div><b>Lead software engineer, <a href="https://hegias.com/en/">HEGIAS</a></b><br>Led the 3D Pipeline team. Made the main service twice as fast by refactoring its core, and rearchitected the 3D file processing services for the cloud.</div></li>
-        <li><span class="when">2013–2016</span><div><b>Game developer and software architect, Medrick Game Studio</b><br>Designed the C++ architecture of two commercial games, cut memory use and wrote tools to track memory leaks. Part-time.</div></li>
+        <li><span class="when"><span lang="en">2023–now</span><span lang="it">2023–oggi</span></span><div><b>Senior software engineer, <a href="https://natzka.com/">Natzka</a></b><br><span lang="en">Develop the custom-built Rust database engine at the core of a decision intelligence platform.</span><span lang="it">Sviluppo il motore di database su misura in Rust di una piattaforma di decision intelligence.</span></div></li>
+        <li><span class="when">2022–2023</span><div><b>Lead software engineer, <a href="https://hegias.com/en/">HEGIAS</a></b><br><span lang="en">Led the 3D Pipeline team. Made the main service twice as fast by refactoring its core, and rearchitected the 3D file processing services for the cloud.</span><span lang="it">Ho guidato il team 3D Pipeline. Ho raddoppiato la velocità del servizio principale rivedendone il nucleo e ho riprogettato per il cloud i servizi di elaborazione dei file 3D.</span></div></li>
+        <li><span class="when">2013–2016</span><div><b><span lang="en">Game developer and software architect, </span><span lang="it">Sviluppatore di giochi e architetto software, </span>Medrick Game Studio</b><br><span lang="en">Designed the C++ architecture of two commercial games, cut memory use and wrote tools to track memory leaks. Part-time.</span><span lang="it">Ho progettato l’architettura C++ di due giochi commerciali, ridotto l’uso di memoria e scritto strumenti per individuare i memory leak. Part-time.</span></div></li>
       </ul>
     </section>
     <section>
-      <h2>Research and education</h2>
+      <h2><span lang="en">Research and education</span><span lang="it">Ricerca e formazione</span></h2>
       <ul class="rows">
-        <li><span class="when">2016–2022</span><div><b>PhD and postdoc in software engineering, USI Lugano</b><br><a href="publications.html">16 peer-reviewed papers</a>, five of them at ICSE, with over 1,500 citations. <a href="pdfs/phd-thesis.pdf">PhD thesis</a></div></li>
-        <li><span class="when">2014–2016</span><div><b>MSc in software engineering, Sharif University of Technology</b><br>Ranked 2nd by GPA. <a href="pdfs/master-thesis-engcover.pdf">Thesis</a> on approximation algorithms for clustering massive data.</div></li>
-        <li><span class="when">2009–2014</span><div><b>BSc in software engineering, Iran University of Science and Technology</b></div></li>
+        <li><span class="when">2016–2022</span><div><b><span lang="en">PhD and postdoc in software engineering, </span><span lang="it">Dottorato e post-doc in ingegneria del software, </span>USI Lugano</b><br><span lang="en"><a href="publications.html">16 peer-reviewed papers</a>, five of them at ICSE, with over 1,500 citations. <a href="pdfs/phd-thesis.pdf">PhD thesis</a></span><span lang="it"><a href="publications.html">16 articoli peer-reviewed</a>, cinque dei quali a ICSE, con oltre 1500 citazioni. <a href="pdfs/phd-thesis.pdf">Tesi di dottorato</a></span></div></li>
+        <li><span class="when">2014–2016</span><div><b><span lang="en">MSc in software engineering, </span><span lang="it">Master in ingegneria del software, </span>Sharif University of Technology</b><br><span lang="en">Ranked 2nd by GPA. <a href="pdfs/master-thesis-engcover.pdf">Thesis</a> on approximation algorithms for clustering massive data.</span><span lang="it">Secondo per media dei voti. <a href="pdfs/master-thesis-engcover.pdf">Tesi</a> sugli algoritmi di approssimazione per il clustering di big data.</span></div></li>
+        <li><span class="when">2009–2014</span><div><b><span lang="en">BSc in software engineering, </span><span lang="it">Bachelor in ingegneria del software, </span>Iran University of Science and Technology</b></div></li>
       </ul>
     </section>
   </main>

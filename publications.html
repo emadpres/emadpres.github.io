@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Publications, Emad Aghajani</title>
+<title data-it="Pubblicazioni, Emad Aghajani">Publications, Emad Aghajani</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Papers, theses, academic service and teaching by Emad Aghajani.">
 <link rel="icon" href="images/favicon.ico">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/settings.js"></script>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-700J0N397W"></script>
 <script>
@@ -28,71 +29,75 @@ cookie_flags: 'SameSite=None;Secure'
       <div>
         <p class="name"><a href="index.html">Emad Aghajani</a></p>
         <p class="role">Senior software engineer</p>
-        <p class="place">Lugano, Switzerland</p>
+        <p class="place"><span lang="en">Lugano, Switzerland</span><span lang="it">Lugano, Svizzera</span></p>
       </div>
     </div>
-    <nav aria-label="Pages"><a href="index.html">CV</a><a href="publications.html" aria-current="page">Publications</a><a href="projects.html">Projects</a></nav>
-    <div class="links"><a href="#" id="mail"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#email"/></svg><span>Email</span></a><a href="https://www.linkedin.com/in/eaghajani/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg><span>LinkedIn</span></a><a href="https://github.com/emadpres/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg><span>GitHub</span></a><a href="pdfs/emad-aghajani-cv.pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span>Download CV</span></a></div>
+    <nav aria-label="Pages" data-it="Pagine"><a href="index.html">CV</a><a href="publications.html" aria-current="page"><span lang="en">Publications</span><span lang="it">Pubblicazioni</span></a><a href="projects.html"><span lang="en">Projects</span><span lang="it">Progetti</span></a></nav>
+    <div class="links"><a href="#" id="mail"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#email"/></svg><span>Email</span></a><a href="https://www.linkedin.com/in/eaghajani/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"/></svg><span>LinkedIn</span></a><a href="https://github.com/emadpres/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"/></svg><span>GitHub</span></a><a href="pdfs/emad-aghajani-cv.pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#download"/></svg><span lang="en">Download CV</span><span lang="it">Scarica CV (inglese)</span></a></div>
+    <div class="switches">
+      <button type="button" role="switch" id="lang" aria-checked="false" aria-label="Italiano"><span aria-hidden="true">EN</span><i></i><span aria-hidden="true">IT</span></button>
+      <button type="button" role="switch" id="mode" aria-checked="false" aria-label="Dark mode" data-it="Modalità scura"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg><i></i><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg></button>
+    </div>
   </div></aside>
   <main class="list">
-    <h1 class="title">Publications</h1>
-    <p class="lead">16 papers from my PhD and postdoc, with over 1,500 citations, on helping developers write code and documentation. Also on <a href="https://scholar.google.com/citations?hl=en&amp;user=DHqlPkAAAAAJ">Google Scholar</a> and <a href="https://dblp.org/pid/200/9157">DBLP</a>.</p>
-    <h2>Papers</h2>
+    <h1 class="title"><span lang="en">Publications</span><span lang="it">Pubblicazioni</span></h1>
+    <p class="lead"><span lang="en">16 papers from my PhD and postdoc, with over 1,500 citations, on helping developers write code and documentation. Also on <a href="https://scholar.google.com/citations?hl=en&amp;user=DHqlPkAAAAAJ">Google Scholar</a> and <a href="https://dblp.org/pid/200/9157">DBLP</a>.</span><span lang="it">16 articoli del mio dottorato e post-doc, con oltre 1500 citazioni, su come aiutare gli sviluppatori a scrivere codice e documentazione. Anche su <a href="https://scholar.google.com/citations?hl=en&amp;user=DHqlPkAAAAAJ">Google Scholar</a> e <a href="https://dblp.org/pid/200/9157">DBLP</a>.</span></p>
+    <h2><span lang="en">Papers</span><span lang="it">Articoli</span></h2>
     <ul>
-      <li><div><b>ICPC 2024</b><small>Conference</small></div><div><h3><a href="https://arxiv.org/abs/2402.00519">Towards Summarizing Code Snippets Using Pre-Trained Transformers</a></h3><p class="by">Antonio Mastropaolo, Matteo Ciniselli, Luca Pascarella, Rosalia Tufano, <b>Emad Aghajani</b>, Gabriele Bavota</p></div></li>
-      <li><div><b>ICSE 2023</b><small>Conference</small></div><div><h3><a href="https://arxiv.org/abs/2302.04098">Source Code Recommender Systems: The Practitioners’ Perspective</a></h3><p class="by">Matteo Ciniselli, Luca Pascarella, <b>Emad Aghajani</b>, Simone Scalabrino, Rocco Oliveto, Gabriele Bavota</p></div></li>
-      <li><div><b>EMSE 2023</b><small>Journal</small></div><div><h3><a href="https://arxiv.org/abs/2212.05738">Automated Variable Renaming: Are We There Yet?</a></h3><p class="by">Antonio Mastropaolo, <b>Emad Aghajani</b>, Luca Pascarella, Gabriele Bavota</p></div></li>
-      <li><div><b>ICSE 2022</b><small>Conference</small></div><div><h3><a href="https://arxiv.org/abs/2201.06865">Using Reinforcement Learning for Load Testing of Video Games</a></h3><p class="by">Rosalia Tufano, Simone Scalabrino, Luca Pascarella, <b>Emad Aghajani</b>, Rocco Oliveto, Gabriele Bavota</p></div></li>
-      <li><div><b>ICSME 2022</b><small>Short paper</small></div><div><h3><a href="https://arxiv.org/abs/2208.07624">Don’t Reinvent the Wheel: Towards Automatic Replacement of Custom Implementations with APIs</a></h3><p class="by">Rosalia Tufano, <b>Emad Aghajani</b>, Gabriele Bavota</p></div></li>
-      <li><div><b>TSE 2021</b><small>Journal</small></div><div><h3><a href="https://arxiv.org/pdf/2108.01585.pdf">An Empirical Study on the Usage of Transformer Models for Code Completion</a></h3><p class="by">Matteo Ciniselli, Nathan Cooper, Luca Pascarella, Antonio Mastropaolo, <b>Emad Aghajani</b>, Denys Poshyvanyk, Massimiliano Di Penta, Gabriele Bavota</p></div></li>
-      <li><div><b>ICSME 2021</b><small>Conference</small></div><div><h3><a href="pdfs/icsme21.pdf">An Empirical Study on Code Comment Completion</a></h3><p class="by">Antonio Mastropaolo, <b>Emad Aghajani</b>, Luca Pascarella, Gabriele Bavota</p></div></li>
-      <li><div><b>ICSE 2021</b><small>Conference</small></div><div><h3><a href="pdfs/icse2021.pdf">Siri, Write the Next Method</a></h3><p class="by">Fengcai Wen, <b>Emad Aghajani</b>, Csaba Nagy, Michele Lanza, Gabriele Bavota</p></div></li>
-      <li><div><b>ICSME 2021</b><small>Short paper</small></div><div><h3><a href="https://www.inf.usi.ch/lanza/Downloads/Wen2021b.pdf">FeaRS: Recommending Complete Android Method Implementations</a></h3><p class="by">Fengcai Wen, Valentina Ferrari, <b>Emad Aghajani</b>, Csaba Nagy, Michele Lanza, Gabriele Bavota</p></div></li>
-      <li><div><b>MSR 2021</b><small>Short paper</small></div><div><h3><a href="pdfs/msr2021-ds.pdf">Sampling Projects in GitHub for MSR Studies</a></h3><p class="by">Ozren Dabic, <b>Emad Aghajani</b>, Gabriele Bavota</p></div></li>
-      <li><div><b>ICSE 2020</b><small>Conference</small></div><div><h3><a href="pdfs/icse2020.pdf">Software Documentation: The Practitioners’ Perspective</a></h3><p class="by"><b>Emad Aghajani</b>, Csaba Nagy, Mario Linares-Vásquez, Laura Moreno, Gabriele Bavota, Michele Lanza, David C. Shepherd</p></div></li>
-      <li><div><b>TSE 2019</b><small>Journal</small></div><div><h3><a href="pdfs/tse2019.pdf">Automated Documentation of Android Apps</a></h3><p class="by"><b>Emad Aghajani</b>, Gabriele Bavota, Mario Linares-Vásquez, Michele Lanza</p></div></li>
-      <li><div><b>ICSE 2019</b><small>Conference</small></div><div><h3><a href="pdfs/icse2019.pdf">Software Documentation Issues Unveiled</a></h3><p class="by"><b>Emad Aghajani</b>, Csaba Nagy, Olga Lucero Vega-Márquez, Mario Linares-Vásquez, Laura Moreno, Gabriele Bavota, Michele Lanza</p></div></li>
-      <li><div><b>ICSME 2018</b><small>Conference</small></div><div><h3><a href="pdfs/icsme2018.pdf">A Large-scale Empirical Study on Linguistic Antipatterns Affecting APIs</a></h3><p class="by"><b>Emad Aghajani</b>, Csaba Nagy, Gabriele Bavota, Michele Lanza</p></div></li>
-      <li><div><b>ICSME 2018</b><small>Doctoral symposium</small></div><div><h3><a href="pdfs/icsme2018-ds.pdf">Context-Aware Software Documentation</a></h3><p class="by"><b>Emad Aghajani</b></p></div></li>
-      <li><div><b>ICPC 2017</b><small>Tool demo</small></div><div><h3><a href="pdfs/icpc2017-td.pdf">The Code Time Machine</a></h3><p class="by"><b>Emad Aghajani</b>, Andrea Mocci, Gabriele Bavota, Michele Lanza</p><p>Best Tool Demo Award</p></div></li>
+      <li><div><b>ICPC 2024</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="https://arxiv.org/abs/2402.00519">Towards Summarizing Code Snippets Using Pre-Trained Transformers</a></h3><p class="by">Antonio Mastropaolo, Matteo Ciniselli, Luca Pascarella, Rosalia Tufano, <b>Emad Aghajani</b>, Gabriele Bavota</p></div></li>
+      <li><div><b>ICSE 2023</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="https://arxiv.org/abs/2302.04098">Source Code Recommender Systems: The Practitioners’ Perspective</a></h3><p class="by">Matteo Ciniselli, Luca Pascarella, <b>Emad Aghajani</b>, Simone Scalabrino, Rocco Oliveto, Gabriele Bavota</p></div></li>
+      <li><div><b>EMSE 2023</b><small><span lang="en">Journal</span><span lang="it">Rivista</span></small></div><div><h3><a href="https://arxiv.org/abs/2212.05738">Automated Variable Renaming: Are We There Yet?</a></h3><p class="by">Antonio Mastropaolo, <b>Emad Aghajani</b>, Luca Pascarella, Gabriele Bavota</p></div></li>
+      <li><div><b>ICSE 2022</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="https://arxiv.org/abs/2201.06865">Using Reinforcement Learning for Load Testing of Video Games</a></h3><p class="by">Rosalia Tufano, Simone Scalabrino, Luca Pascarella, <b>Emad Aghajani</b>, Rocco Oliveto, Gabriele Bavota</p></div></li>
+      <li><div><b>ICSME 2022</b><small><span lang="en">Short paper</span><span lang="it">Articolo breve</span></small></div><div><h3><a href="https://arxiv.org/abs/2208.07624">Don’t Reinvent the Wheel: Towards Automatic Replacement of Custom Implementations with APIs</a></h3><p class="by">Rosalia Tufano, <b>Emad Aghajani</b>, Gabriele Bavota</p></div></li>
+      <li><div><b>TSE 2021</b><small><span lang="en">Journal</span><span lang="it">Rivista</span></small></div><div><h3><a href="https://arxiv.org/pdf/2108.01585.pdf">An Empirical Study on the Usage of Transformer Models for Code Completion</a></h3><p class="by">Matteo Ciniselli, Nathan Cooper, Luca Pascarella, Antonio Mastropaolo, <b>Emad Aghajani</b>, Denys Poshyvanyk, Massimiliano Di Penta, Gabriele Bavota</p></div></li>
+      <li><div><b>ICSME 2021</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="pdfs/icsme21.pdf">An Empirical Study on Code Comment Completion</a></h3><p class="by">Antonio Mastropaolo, <b>Emad Aghajani</b>, Luca Pascarella, Gabriele Bavota</p></div></li>
+      <li><div><b>ICSE 2021</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="pdfs/icse2021.pdf">Siri, Write the Next Method</a></h3><p class="by">Fengcai Wen, <b>Emad Aghajani</b>, Csaba Nagy, Michele Lanza, Gabriele Bavota</p></div></li>
+      <li><div><b>ICSME 2021</b><small><span lang="en">Short paper</span><span lang="it">Articolo breve</span></small></div><div><h3><a href="https://www.inf.usi.ch/lanza/Downloads/Wen2021b.pdf">FeaRS: Recommending Complete Android Method Implementations</a></h3><p class="by">Fengcai Wen, Valentina Ferrari, <b>Emad Aghajani</b>, Csaba Nagy, Michele Lanza, Gabriele Bavota</p></div></li>
+      <li><div><b>MSR 2021</b><small><span lang="en">Short paper</span><span lang="it">Articolo breve</span></small></div><div><h3><a href="pdfs/msr2021-ds.pdf">Sampling Projects in GitHub for MSR Studies</a></h3><p class="by">Ozren Dabic, <b>Emad Aghajani</b>, Gabriele Bavota</p></div></li>
+      <li><div><b>ICSE 2020</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="pdfs/icse2020.pdf">Software Documentation: The Practitioners’ Perspective</a></h3><p class="by"><b>Emad Aghajani</b>, Csaba Nagy, Mario Linares-Vásquez, Laura Moreno, Gabriele Bavota, Michele Lanza, David C. Shepherd</p></div></li>
+      <li><div><b>TSE 2019</b><small><span lang="en">Journal</span><span lang="it">Rivista</span></small></div><div><h3><a href="pdfs/tse2019.pdf">Automated Documentation of Android Apps</a></h3><p class="by"><b>Emad Aghajani</b>, Gabriele Bavota, Mario Linares-Vásquez, Michele Lanza</p></div></li>
+      <li><div><b>ICSE 2019</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="pdfs/icse2019.pdf">Software Documentation Issues Unveiled</a></h3><p class="by"><b>Emad Aghajani</b>, Csaba Nagy, Olga Lucero Vega-Márquez, Mario Linares-Vásquez, Laura Moreno, Gabriele Bavota, Michele Lanza</p></div></li>
+      <li><div><b>ICSME 2018</b><small><span lang="en">Conference</span><span lang="it">Conferenza</span></small></div><div><h3><a href="pdfs/icsme2018.pdf">A Large-scale Empirical Study on Linguistic Antipatterns Affecting APIs</a></h3><p class="by"><b>Emad Aghajani</b>, Csaba Nagy, Gabriele Bavota, Michele Lanza</p></div></li>
+      <li><div><b>ICSME 2018</b><small><span lang="en">Doctoral symposium</span><span lang="it">Simposio di dottorato</span></small></div><div><h3><a href="pdfs/icsme2018-ds.pdf">Context-Aware Software Documentation</a></h3><p class="by"><b>Emad Aghajani</b></p></div></li>
+      <li><div><b>ICPC 2017</b><small><span lang="en">Tool demo</span><span lang="it">Demo di uno strumento</span></small></div><div><h3><a href="pdfs/icpc2017-td.pdf">The Code Time Machine</a></h3><p class="by"><b>Emad Aghajani</b>, Andrea Mocci, Gabriele Bavota, Michele Lanza</p><p><span lang="en">Best Tool Demo Award</span><span lang="it">Premio per la migliore demo</span></p></div></li>
     </ul>
-    <h2>Theses</h2>
+    <h2><span lang="en">Theses</span><span lang="it">Tesi</span></h2>
     <ul>
-      <li><div><b>USI 2020</b><small>PhD thesis</small></div><div><h3><a href="pdfs/phd-thesis.pdf">Software Documentation: Automation and Challenges</a></h3><p class="by"><b>Emad Aghajani</b></p></div></li>
-      <li><div><b>Sharif 2016</b><small>Master thesis</small></div><div><h3><a href="pdfs/master-thesis-engcover.pdf">Approximation Algorithms for Clustering Points in the Distributed Model</a></h3><p class="by"><b>Emad Aghajani</b></p></div></li>
+      <li><div><b>USI 2020</b><small><span lang="en">PhD thesis</span><span lang="it">Tesi di dottorato</span></small></div><div><h3><a href="pdfs/phd-thesis.pdf">Software Documentation: Automation and Challenges</a></h3><p class="by"><b>Emad Aghajani</b></p></div></li>
+      <li><div><b>Sharif 2016</b><small><span lang="en">Master thesis</span><span lang="it">Tesi di master</span></small></div><div><h3><a href="pdfs/master-thesis-engcover.pdf">Approximation Algorithms for Clustering Points in the Distributed Model</a></h3><p class="by"><b>Emad Aghajani</b></p></div></li>
     </ul>
-    <h2 id="research">Research positions</h2>
+    <h2 id="research"><span lang="en">Research positions</span><span lang="it">Posizioni di ricerca</span></h2>
     <ul>
-      <li><div><b>2020–2022</b></div><div>Postdoctoral researcher, SEART group, Software Institute, USI</div></li>
-      <li><div><b>2016–2020</b></div><div>PhD researcher, REVEAL group, Software Institute, USI, supervised by Michele Lanza and Gabriele Bavota</div></li>
-      <li><div><b>2019</b></div><div>Visiting researcher, Concordia University, Montreal</div></li>
-      <li><div><b>2015–2016</b></div><div>Research assistant, Algorithms and Combinatorics Lab, Sharif University of Technology</div></li>
+      <li><div><b>2020–2022</b></div><div><span lang="en">Postdoctoral researcher, SEART group, Software Institute, USI</span><span lang="it">Ricercatore post-doc, gruppo SEART, Software Institute, USI</span></div></li>
+      <li><div><b>2016–2020</b></div><div><span lang="en">PhD researcher, REVEAL group, Software Institute, USI, supervised by Michele Lanza and Gabriele Bavota</span><span lang="it">Dottorando, gruppo REVEAL, Software Institute, USI, con la supervisione di Michele Lanza e Gabriele Bavota</span></div></li>
+      <li><div><b>2019</b></div><div><span lang="en">Visiting researcher, Concordia University, Montreal</span><span lang="it">Ricercatore ospite, Concordia University, Montréal</span></div></li>
+      <li><div><b>2015–2016</b></div><div><span lang="en">Research assistant, Algorithms and Combinatorics Lab, Sharif University of Technology</span><span lang="it">Assistente di ricerca, Algorithms and Combinatorics Lab, Sharif University of Technology</span></div></li>
     </ul>
-    <h2 id="awards">Awards</h2>
+    <h2 id="awards"><span lang="en">Awards</span><span lang="it">Premi e riconoscimenti</span></h2>
     <ul>
-      <li><div><b>2017</b></div><div>Best Tool Demo Award, ICPC 2017</div></li>
-      <li><div><b>2016</b></div><div>2nd by GPA among software engineering students, Sharif University of Technology</div></li>
-      <li><div><b>2016</b></div><div>4th among more than 4,000 in Iran’s nationwide PhD admission exam</div></li>
-      <li><div><b>2016</b></div><div>Scholarship from Iran’s National Elites Foundation</div></li>
-      <li><div><b>2014</b></div><div>7th among more than 30,000 in Iran’s nationwide MSc admission exam</div></li>
-      <li><div><b>2012</b></div><div>Coached the university team to 8th place among universities in the ACM ICPC programming contest, Tehran regional</div></li>
+      <li><div><b>2017</b></div><div><span lang="en">Best Tool Demo Award, ICPC 2017</span><span lang="it">Premio per la migliore demo di uno strumento, ICPC 2017</span></div></li>
+      <li><div><b>2016</b></div><div><span lang="en">2nd by GPA among software engineering students, Sharif University of Technology</span><span lang="it">Secondo per media dei voti tra gli studenti di ingegneria del software, Sharif University of Technology</span></div></li>
+      <li><div><b>2016</b></div><div><span lang="en">4th among more than 4,000 in Iran’s nationwide PhD admission exam</span><span lang="it">Quarto su oltre 4000 candidati all’esame nazionale iraniano di ammissione al dottorato</span></div></li>
+      <li><div><b>2016</b></div><div><span lang="en">Scholarship from Iran’s National Elites Foundation</span><span lang="it">Borsa di studio della National Elites Foundation iraniana</span></div></li>
+      <li><div><b>2014</b></div><div><span lang="en">7th among more than 30,000 in Iran’s nationwide MSc admission exam</span><span lang="it">Settimo su oltre 30&nbsp;000 candidati all’esame nazionale iraniano di ammissione al master</span></div></li>
+      <li><div><b>2012</b></div><div><span lang="en">Coached the university team to 8th place among universities in the ACM ICPC programming contest, Tehran regional</span><span lang="it">Allenatore della squadra universitaria, ottava tra le università alla gara di programmazione ACM ICPC, fase regionale di Teheran</span></div></li>
     </ul>
-    <h2 id="service">Academic service</h2>
+    <h2 id="service"><span lang="en">Academic service</span><span lang="it">Attività accademiche</span></h2>
     <ul>
-      <li><div><b>ICPC 2022</b></div><div><a href="https://conf.researchr.org/home/icpc-2022">Research track, program committee</a></div></li>
-      <li><div><b>ASE 2021</b></div><div><a href="https://conf.researchr.org/track/ase-2021/ase-2021-artifact-evaluation">Artifacts track, program committee</a></div></li>
-      <li><div><b>ESEC/FSE 2021</b></div><div><a href="https://2021.esec-fse.org/track/fse-2021-artifacts">Artifacts track, program committee</a></div></li>
-      <li><div><b>SCAM 2021</b></div><div><a href="https://www.ieee-scam.org/2021/#cfpengtrack">Engineering track, program committee</a></div></li>
-      <li><div><b>MSR 2021</b></div><div><a href="https://2021.msrconf.org/track/msr-2021-shadow-pc">Shadow program committee</a></div></li>
-      <li><div><b>FSE 2021</b></div><div>Session chair</div></li>
-      <li><div><b>Journal reviewer</b></div><div><a href="https://www.computer.org/csdl/journal/ts">Transactions on Software Engineering (TSE)</a>, <a href="https://dl.acm.org/journal/tosem">Transactions on Software Engineering and Methodology (TOSEM)</a>, <a href="https://www.journals.elsevier.com/journal-of-systems-and-software">Journal of Systems and Software (JSS)</a>, <a href="https://www.computer.org/csdl/magazine/so">IEEE Software</a>, <a href="https://www.journals.elsevier.com/information-and-software-technology">Information and Software Technology</a>, <a href="https://onlinelibrary.wiley.com/journal/20477481/">Journal of Software: Evolution and Process</a>, <a href="https://www.springer.com/journal/10515/">Automated Software Engineering</a>. <a href="https://publons.com/researcher/4004795/emad-aghajani/peer-review/">Review history</a></div></li>
+      <li><div><b>ICPC 2022</b></div><div><a href="https://conf.researchr.org/home/icpc-2022"><span lang="en">Research track, program committee</span><span lang="it">Research track, comitato di programma</span></a></div></li>
+      <li><div><b>ASE 2021</b></div><div><a href="https://conf.researchr.org/track/ase-2021/ase-2021-artifact-evaluation"><span lang="en">Artifacts track, program committee</span><span lang="it">Artifacts track, comitato di programma</span></a></div></li>
+      <li><div><b>ESEC/FSE 2021</b></div><div><a href="https://2021.esec-fse.org/track/fse-2021-artifacts"><span lang="en">Artifacts track, program committee</span><span lang="it">Artifacts track, comitato di programma</span></a></div></li>
+      <li><div><b>SCAM 2021</b></div><div><a href="https://www.ieee-scam.org/2021/#cfpengtrack"><span lang="en">Engineering track, program committee</span><span lang="it">Engineering track, comitato di programma</span></a></div></li>
+      <li><div><b>MSR 2021</b></div><div><a href="https://2021.msrconf.org/track/msr-2021-shadow-pc"><span lang="en">Shadow program committee</span><span lang="it">Comitato di programma ombra</span></a></div></li>
+      <li><div><b>FSE 2021</b></div><div><span lang="en">Session chair</span><span lang="it">Presidente di sessione</span></div></li>
+      <li><div><b><span lang="en">Journal reviewer</span><span lang="it">Revisore per riviste</span></b></div><div><a href="https://www.computer.org/csdl/journal/ts">Transactions on Software Engineering (TSE)</a>, <a href="https://dl.acm.org/journal/tosem">Transactions on Software Engineering and Methodology (TOSEM)</a>, <a href="https://www.journals.elsevier.com/journal-of-systems-and-software">Journal of Systems and Software (JSS)</a>, <a href="https://www.computer.org/csdl/magazine/so">IEEE Software</a>, <a href="https://www.journals.elsevier.com/information-and-software-technology">Information and Software Technology</a>, <a href="https://onlinelibrary.wiley.com/journal/20477481/">Journal of Software: Evolution and Process</a>, <a href="https://www.springer.com/journal/10515/">Automated Software Engineering</a>. <a href="https://publons.com/researcher/4004795/emad-aghajani/peer-review/"><span lang="en">Review history</span><span lang="it">Storico delle revisioni</span></a></div></li>
     </ul>
-    <h2 id="teaching">Teaching</h2>
+    <h2 id="teaching"><span lang="en">Teaching</span><span lang="it">Insegnamento</span></h2>
     <ul>
-      <li><div><b>Instructor</b></div><div><h3>University of Applied Science and Technology</h3><p>Software Development Methodologies, Fall 2014, Spring 2015</p></div></li>
-      <li><div><b>Teaching assistant</b></div><div><h3>Università della Svizzera italiana</h3><p><a href="https://search.usi.ch/en/courses/35278790/software-atelier-1-fundamentals-of-informatics">Software Atelier 1: Fundamentals of Informatics</a>, Fall 2017, 2018, 2019</p><p><a href="https://search.usi.ch/en/courses/35278337/software-atelier-4-software-engineering-project">Software Atelier 4: Software Engineering Project</a>, Spring 2018, 2019</p><p>Databases (graduate), Fall 2016</p></div></li>
-      <li><div><b>Teaching assistant</b></div><div><h3>Sharif University of Technology</h3><p>Fundamentals of Programming in C, Spring 2016</p><p>Patterns in Software Engineering (graduate), Spring 2015</p></div></li>
-      <li><div><b>Teaching assistant</b></div><div><h3>Iran University of Science and Technology</h3><p>Design and Analysis of Algorithms, Spring 2011</p><p>Advanced Programming, Spring 2010, 2011</p></div></li>
+      <li><div><b><span lang="en">Instructor</span><span lang="it">Docente</span></b></div><div><h3>University of Applied Science and Technology</h3><p>Software Development Methodologies, <span lang="en">Fall 2014, Spring 2015</span><span lang="it">autunno 2014, primavera 2015</span></p></div></li>
+      <li><div><b><span lang="en">Teaching assistant</span><span lang="it">Assistente</span></b></div><div><h3>Università della Svizzera italiana</h3><p><a href="https://search.usi.ch/en/courses/35278790/software-atelier-1-fundamentals-of-informatics">Software Atelier 1: Fundamentals of Informatics</a>, <span lang="en">Fall 2017, 2018, 2019</span><span lang="it">autunno 2017, 2018, 2019</span></p><p><a href="https://search.usi.ch/en/courses/35278337/software-atelier-4-software-engineering-project">Software Atelier 4: Software Engineering Project</a>, <span lang="en">Spring 2018, 2019</span><span lang="it">primavera 2018, 2019</span></p><p>Databases<span lang="en"> (graduate)</span><span lang="it"> (corso di master)</span>, <span lang="en">Fall 2016</span><span lang="it">autunno 2016</span></p></div></li>
+      <li><div><b><span lang="en">Teaching assistant</span><span lang="it">Assistente</span></b></div><div><h3>Sharif University of Technology</h3><p>Fundamentals of Programming in C, <span lang="en">Spring 2016</span><span lang="it">primavera 2016</span></p><p>Patterns in Software Engineering<span lang="en"> (graduate)</span><span lang="it"> (corso di master)</span>, <span lang="en">Spring 2015</span><span lang="it">primavera 2015</span></p></div></li>
+      <li><div><b><span lang="en">Teaching assistant</span><span lang="it">Assistente</span></b></div><div><h3>Iran University of Science and Technology</h3><p>Design and Analysis of Algorithms, <span lang="en">Spring 2011</span><span lang="it">primavera 2011</span></p><p>Advanced Programming, <span lang="en">Spring 2010, 2011</span><span lang="it">primavera 2010, 2011</span></p></div></li>
     </ul>
   </main>
 </div>
