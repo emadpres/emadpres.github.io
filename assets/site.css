@@ -53,7 +53,7 @@ main h2{font-size:22px;line-height:1.2;color:var(--blue);margin-bottom:12px}
 .grid figure svg,.grid figure img{width:100%;height:100%;display:block;object-fit:cover}
 .grid h2{color:var(--ink);font-size:21px;margin:14px 0 4px}
 .grid .state{color:var(--blue);font-weight:700;margin-bottom:4px}
-.part{margin-top:48px}.part+.grid{margin-top:16px}
+.part{margin-top:48px;scroll-margin-top:24px}.part+.grid{margin-top:16px}
 .grid .links,.feature .links{margin-top:2px;font-weight:500}
 .feature{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px 28px;align-items:start;max-width:1080px;margin:16px 0 32px}
 .feature figure>*{width:100%;height:auto;display:block}
